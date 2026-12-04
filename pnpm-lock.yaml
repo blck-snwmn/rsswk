@@ -196,8 +196,8 @@ importers:
         specifier: 1.4.12
         version: 1.4.12(@types/node@26.6.11)(vitest@5.0.5(@types/node@26.6.11)(vite@8.3.1(@types/node@26.6.11)(esbuild@0.28.2)))
       '@informalsystems/quint':
-        specifier: 0.33.1
-        version: 0.33.1
+        specifier: 0.35.0
+        version: 0.35.0
       '@types/node':
         specifier: 26.6.11
         version: 26.6.11
@@ -696,8 +696,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@informalsystems/quint@0.33.1':
-    resolution: {integrity: sha512-EYsgxr9SEsumYiix6pD8jbXPiPJoNbQaUxnrLE+dSVL+B9eQHPkVjSW7CBFEoBeMhau/1n70DAQOKvgxa1pVfw==}
+  '@informalsystems/quint@0.35.0':
+    resolution: {integrity: sha512-IMCoGVKZCmbTLvvaZnAdpYj8xIIde+8TEOhpVV/lsljWPl9+OdsRoZv8PpvV7KYXyvDlUGfVEf9TPQ8GDzjmeA==}
     engines: {node: '>=18'}
     hasBin: true
 
@@ -2593,7 +2593,7 @@ snapshots:
   '@img/sharp-win32-x64@0.35.5':
     optional: true
 
-  '@informalsystems/quint@0.33.1':
+  '@informalsystems/quint@0.35.0':
     dependencies:
       '@grpc/grpc-js': 1.14.6
       '@grpc/proto-loader': 0.7.15
