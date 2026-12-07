@@ -5,7 +5,7 @@ export default defineConfig({
 	plugins: [
 		cloudflareTest({
 			remoteBindings: false,
-			experimental: { newConfig: true },
+			config: true,
 		}),
 	],
 	test: {
