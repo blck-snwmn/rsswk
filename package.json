@@ -19,7 +19,7 @@
 	},
 	"devDependencies": {
 		"@cloudflare/vitest-plugin": "1.4.12",
-		"@informalsystems/quint": "0.33.1",
+		"@informalsystems/quint": "0.35.0",
 		"@types/node": "26.6.11",
 		"cf": "1.0.0-rc.6",
 		"oxfmt": "0.80.0",
