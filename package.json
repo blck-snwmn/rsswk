@@ -2,7 +2,7 @@
 	"name": "rsswk",
 	"version": "0.0.0",
 	"private": true,
-	"packageManager": "pnpm@12.15.0",
+	"packageManager": "pnpm@12.25.1",
 	"scripts": {
 		"deploy": "cf deploy --mode production",
 		"dev": "cf dev",
@@ -18,20 +18,20 @@
 		"spec:verify:dup": "quint verify spec/rsswk.qnt --invariant=noDupUnlessFailed"
 	},
 	"devDependencies": {
-		"@cloudflare/vitest-plugin": "1.4.7",
-		"@informalsystems/quint": "0.33.0",
-		"@types/node": "26.6.5",
-		"cf": "1.0.0-beta.21",
-		"oxfmt": "0.74.0",
-		"oxlint": "1.89.0",
-		"oxlint-tsgolint": "7.0.2005",
-		"rollup": "4.65.0",
+		"@cloudflare/vitest-plugin": "1.4.12",
+		"@informalsystems/quint": "0.33.1",
+		"@types/node": "26.6.11",
+		"cf": "1.0.0-rc.6",
+		"oxfmt": "0.80.0",
+		"oxlint": "1.95.0",
+		"oxlint-tsgolint": "7.0.2009",
+		"rollup": "4.65.1",
 		"typescript": "7.0.2",
-		"vitest": "5.0.5",
-		"wrangler": "4.152.0"
+		"vitest": "5.1.2",
+		"wrangler": "4.169.0"
 	},
 	"dependencies": {
-		"fast-xml-parser": "5.11.2",
+		"fast-xml-parser": "5.12.1",
 		"robots-parser": "3.0.1"
 	},
 	"type": "module"
