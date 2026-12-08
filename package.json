@@ -18,7 +18,7 @@
 		"spec:verify:dup": "quint verify spec/rsswk.qnt --invariant=noDupUnlessFailed"
 	},
 	"devDependencies": {
-		"@cloudflare/vitest-plugin": "1.10.1",
+		"@cloudflare/vitest-plugin": "1.10.2",
 		"@informalsystems/quint": "0.35.0",
 		"@types/node": "26.6.11",
 		"cf": "1.0.0-rc.6",
