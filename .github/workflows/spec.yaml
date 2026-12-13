@@ -31,6 +31,17 @@ jobs:
       - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
         with:
           run_install: true
+      # quint downloads its Rust evaluator and Apalache from GitHub releases without a token
+      # and keeps them in ~/.quint. Cache that directory so runs don't hit the unauthenticated
+      # API rate limit. The key follows the quint version, which decides the downloaded versions.
+      - name: Get quint version
+        id: quint
+        run: echo "version=$(jq -r '.devDependencies["@informalsystems/quint"] // .dependencies["@informalsystems/quint"]' package.json)" >> "$GITHUB_OUTPUT"
+      - name: Cache quint downloads
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/.quint
+          key: quint-${{ runner.os }}-${{ steps.quint.outputs.version }}
       - name: Run scenario tests
         run: pnpm run spec:test
       # quint verify uses Apalache, which needs Java 21. The runner defaults to an older Java,
