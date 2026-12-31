@@ -196,8 +196,8 @@ importers:
         specifier: 1.13.2
         version: 1.13.2(@types/node@26.6.12)(vitest@5.1.2(@types/node@26.6.12)(vite@8.3.1(@types/node@26.6.12)(esbuild@0.28.2)))
       '@informalsystems/quint':
-        specifier: 0.35.0
-        version: 0.35.0
+        specifier: 0.35.1
+        version: 0.35.1
       '@types/node':
         specifier: 26.6.12
         version: 26.6.12
@@ -666,8 +666,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@informalsystems/quint@0.35.0':
-    resolution: {integrity: sha512-IMCoGVKZCmbTLvvaZnAdpYj8xIIde+8TEOhpVV/lsljWPl9+OdsRoZv8PpvV7KYXyvDlUGfVEf9TPQ8GDzjmeA==}
+  '@informalsystems/quint@0.35.1':
+    resolution: {integrity: sha512-iE+akSuruV0OmJzE6M4lv4DrjO2zINyQdpSrTwCMfcjYMnCaJO+rc4KwM5KXJv/iWlzcX3KzB6sFe6BaU3vXdQ==}
     engines: {node: '>=18'}
     hasBin: true
 
@@ -2256,7 +2256,7 @@ snapshots:
   '@img/sharp-win32-x64@0.35.5':
     optional: true
 
-  '@informalsystems/quint@0.35.0':
+  '@informalsystems/quint@0.35.1':
     dependencies:
       '@grpc/grpc-js': 1.14.6
       '@grpc/proto-loader': 0.7.15
@@ -2268,6 +2268,7 @@ snapshots:
       '@types/seedrandom': 3.0.8
       adm-zip: 0.6.1
       antlr4ts: 0.5.0-alpha.4
+      bignumber.js: 9.3.1
       chalk: 4.1.2
       cli-progress: 3.12.0
       cross-spawn: 7.0.6
